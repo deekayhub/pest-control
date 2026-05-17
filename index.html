@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Deep Pest Control</title>
+
+  <link href="assets/css/style.css" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="assets/js/config.js"></script>
+</head>
+<body class="bg-background text-on-background antialiased">
+
+<!-- Top Navigation Bar -->
+<header class="bg-surface/90 backdrop-blur-md dark:bg-surface-dim/90 docked full-width top-0 sticky z-50 shadow-sm border-b border-outline-variant/20">
+  <div class="flex justify-between items-center w-full px-margin-desktop h-20 max-w-container-max mx-auto">
+    <div class="flex items-center gap-2">
+      <a href="index.html"><span class="text-headline-md font-headline-md font-bold text-primary dark:text-primary-fixed-dim">Deep Pest Control</span></a>
+    </div>
+    <nav class="hidden md:flex items-center gap-base">
+      <a class="font-label-md text-label-md text-primary dark:text-primary-fixed-dim font-bold border-b-2 border-primary px-4 py-2 hover:bg-surface-container-high transition-colors duration-200" href="index.html">Home</a>
+      <a class="font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary px-4 py-2 hover:bg-surface-container-high transition-colors duration-200" href="#">About Us</a>
+      <a class="font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary px-4 py-2 hover:bg-surface-container-high transition-colors duration-200" href="#">Services</a>
+      <a class="font-label-md text-label-md text-on-surface-variant dark:text-on-surface-variant hover:text-primary px-4 py-2 hover:bg-surface-container-high transition-colors duration-200" href="contact.html">Contact</a>
+    </nav>
+    <div class="flex items-center gap-gutter">
+      <div class="hidden lg:flex items-center gap-2">
+        <a class="flex items-center gap-2 text-primary font-bold" href="tel:9999999999">
+          <span class="material-symbols-outlined">phone_in_talk</span>
+          <span class="font-label-md text-label-md">Call Now</span>
+        </a>
+      </div>
+      <button data-open-modal class="bg-primary text-on-primary px-8 py-4 rounded-lg font-button-text text-button-text hover:bg-primary-container transition-all active:scale-95 shadow-sm">
+        Get Free Inspection
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Hero Section -->
+<section class="relative h-[750px] flex items-center justify-start overflow-hidden">
+  <img
+    alt="A safe family home"
+    class="absolute inset-0 w-full h-full object-cover"
+    src="/assets/images/pest-control-banner.png"
+  />
+  <div class="absolute inset-0 hero-gradient"></div>
+  <div class="relative w-full max-w-container-max mx-auto px-margin-desktop">
+    <div class="max-w-2xl text-white">
+      <h1 class="font-headline-xl text-headline-xl mb-stack-md">Professional Pest Control Services</h1>
+      <p class="font-body-lg text-body-lg mb-section-gap opacity-90 leading-relaxed">Safe, eco-friendly, and effective pest control solutions for termites, cockroaches, rodents, mosquitoes, bed bugs, ants, and more. Trusted experts delivering fast and long-lasting protection.</p>
+      <div class="flex flex-wrap gap-gutter">
+        <button data-open-modal class="bg-[#2d6a4f] text-white px-8 py-4 rounded-lg font-button-text text-button-text hover:opacity-90 transition-all active:scale-95 shadow-lg">Get Free Inspection</button>
+        <button class="bg-white/10 backdrop-blur-md border-2 border-white text-white px-8 py-4 rounded-lg font-button-text text-button-text hover:bg-white/20 transition-all active:scale-95">Call Now</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Trust Badges -->
+<div class="bg-surface-container-low py-stack-md">
+  <div class="max-w-container-max mx-auto px-margin-desktop flex flex-wrap justify-center gap-12 md:justify-between items-center opacity-70">
+    <div class="flex items-center gap-2 hover:opacity-100 transition-opacity">
+      <span class="material-symbols-outlined text-primary text-3xl">verified_user</span>
+      <span class="font-label-md text-label-md uppercase tracking-widest">EPA Licensed</span>
+    </div>
+    <div class="flex items-center gap-2 hover:opacity-100 transition-opacity">
+      <span class="material-symbols-outlined text-primary text-3xl">security</span>
+      <span class="font-label-md text-label-md uppercase tracking-widest">Fully Bonded</span>
+    </div>
+    <div class="flex items-center gap-2 hover:opacity-100 transition-opacity">
+      <span class="material-symbols-outlined text-primary text-3xl">health_and_safety</span>
+      <span class="font-label-md text-label-md uppercase tracking-widest">Insured Professionals</span>
+    </div>
+    <div class="flex items-center gap-2 hover:opacity-100 transition-opacity">
+      <span class="material-symbols-outlined text-primary text-3xl">eco</span>
+      <span class="font-label-md text-label-md uppercase tracking-widest">Eco-Safe Methods</span>
+    </div>
+  </div>
+</div>
+
+<!-- Services Overview -->
+<section class="py-section-gap bg-surface">
+  <div class="max-w-container-max mx-auto px-margin-desktop">
+    <div class="mb-stack-md text-center max-w-2xl mx-auto">
+      <h2 class="font-headline-lg text-headline-lg text-primary mb-4">Service</h2>
+      <p class="font-body-md text-body-md text-on-surface-variant">We don't just treat symptoms; we eliminate the source. Expert care for every type of local infestation.</p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter mt-stack-md">
+
+      <div class="bg-white p-8 rounded-xl shadow-[0px_4px_20px_rgba(0,0,0,0.05)] hover:shadow-[0px_8px_30px_rgba(0,0,0,0.08)] transition-all group">
+        <div class="w-16 h-16 bg-primary-container/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary-container/20 transition-colors">
+          <span class="material-symbols-outlined text-primary text-3xl">pest_control</span>
+        </div>
+        <h3 class="font-headline-md text-headline-md mb-3">Termites</h3>
+        <p class="font-body-md text-body-md text-on-surface-variant mb-6">Structural protection and liquid soil barriers to stop wood-destroying insects.</p>
+        <a class="flex items-center text-primary font-bold gap-2 group-hover:gap-3 transition-all" href="#">
+          <span class="font-label-md text-label-md">Learn More</span>
+          <span class="material-symbols-outlined text-sm">arrow_forward</span>
+        </a>
+      </div>
+
+      <div class="bg-white p-8 rounded-xl shadow-[0px_4px_20px_rgba(0,0,0,0.05)] hover:shadow-[0px_8px_30px_rgba(0,0,0,0.08)] transition-all group">
+        <div class="w-16 h-16 bg-primary-container/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary-container/20 transition-colors">
+          <span class="material-symbols-outlined text-primary text-3xl">mouse</span>
+        </div>
+        <h3 class="font-headline-md text-headline-md mb-3">Rodents</h3>
+        <p class="font-body-md text-body-md text-on-surface-variant mb-6">Humane removal and exclusion services to keep rats and mice out for good.</p>
+        <a class="flex items-center text-primary font-bold gap-2 group-hover:gap-3 transition-all" href="#">
+          <span class="font-label-md text-label-md">Learn More</span>
+          <span class="material-symbols-outlined text-sm">arrow_forward</span>
+        </a>
+      </div>
+
+      <div class="bg-white p-8 rounded-xl shadow-[0px_4px_20px_rgba(0,0,0,0.05)] hover:shadow-[0px_8px_30px_rgba(0,0,0,0.08)] transition-all group">
+        <div class="w-16 h-16 bg-primary-container/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary-container/20 transition-colors">
+          <span class="material-symbols-outlined text-primary text-3xl">bed</span>
+        </div>
+        <h3 class="font-headline-md text-headline-md mb-3">Bed Bugs</h3>
+        <p class="font-body-md text-body-md text-on-surface-variant mb-6">Heat treatments and rapid response to ensure your family sleeps soundly.</p>
+        <a class="flex items-center text-primary font-bold gap-2 group-hover:gap-3 transition-all" href="#">
+          <span class="font-label-md text-label-md">Learn More</span>
+          <span class="material-symbols-outlined text-sm">arrow_forward</span>
+        </a>
+      </div>
+
+      <div class="bg-white p-8 rounded-xl shadow-[0px_4px_20px_rgba(0,0,0,0.05)] hover:shadow-[0px_8px_30px_rgba(0,0,0,0.08)] transition-all group">
+        <div class="w-16 h-16 bg-primary-container/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary-container/20 transition-colors">
+          <span class="material-symbols-outlined text-primary text-3xl">bug_report</span>
+        </div>
+        <h3 class="font-headline-md text-headline-md mb-3">General Pests</h3>
+        <p class="font-body-md text-body-md text-on-surface-variant mb-6">Year-round defense against ants, spiders, cockroaches, and more.</p>
+        <a class="flex items-center text-primary font-bold gap-2 group-hover:gap-3 transition-all" href="#">
+          <span class="font-label-md text-label-md">Learn More</span>
+          <span class="material-symbols-outlined text-sm">arrow_forward</span>
+        </a>
+      </div>
+
+      <div class="bg-white p-8 rounded-xl shadow-[0px_4px_20px_rgba(0,0,0,0.05)] hover:shadow-[0px_8px_30px_rgba(0,0,0,0.08)] transition-all group">
+        <div class="w-16 h-16 bg-primary-container/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary-container/20 transition-colors">
+          <span class="material-symbols-outlined text-primary text-3xl">bug_report</span>
+        </div>
+        <h3 class="font-headline-md text-headline-md mb-3">Ants Control</h3>
+        <p class="font-body-md text-body-md text-on-surface-variant mb-6">Targeted baiting and barrier treatments to eliminate ant colonies at the source.</p>
+        <a class="flex items-center text-primary font-bold gap-2 group-hover:gap-3 transition-all" href="#">
+          <span class="font-label-md text-label-md">Learn More</span>
+          <span class="material-symbols-outlined text-sm">arrow_forward</span>
+        </a>
+      </div>
+
+      <div class="bg-white p-8 rounded-xl shadow-[0px_4px_20px_rgba(0,0,0,0.05)] hover:shadow-[0px_8px_30px_rgba(0,0,0,0.08)] transition-all group">
+        <div class="w-16 h-16 bg-primary-container/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary-container/20 transition-colors">
+          <span class="material-symbols-outlined text-primary text-3xl">pest_control</span>
+        </div>
+        <h3 class="font-headline-md text-headline-md mb-3">Cockroach Control</h3>
+        <p class="font-body-md text-body-md text-on-surface-variant mb-6">Comprehensive gel baiting and IPM strategies for complete roach elimination.</p>
+        <a class="flex items-center text-primary font-bold gap-2 group-hover:gap-3 transition-all" href="#">
+          <span class="font-label-md text-label-md">Learn More</span>
+          <span class="material-symbols-outlined text-sm">arrow_forward</span>
+        </a>
+      </div>
+
+      <div class="bg-white p-8 rounded-xl shadow-[0px_4px_20px_rgba(0,0,0,0.05)] hover:shadow-[0px_8px_30px_rgba(0,0,0,0.08)] transition-all group">
+        <div class="w-16 h-16 bg-primary-container/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary-container/20 transition-colors">
+          <span class="material-symbols-outlined text-primary text-3xl">cleaning_services</span>
+        </div>
+        <h3 class="font-headline-md text-headline-md mb-3">Fleas Control</h3>
+        <p class="font-body-md text-body-md text-on-surface-variant mb-6">Rapid flea treatment for homes and pets with long-lasting residual protection.</p>
+        <a class="flex items-center text-primary font-bold gap-2 group-hover:gap-3 transition-all" href="#">
+          <span class="font-label-md text-label-md">Learn More</span>
+          <span class="material-symbols-outlined text-sm">arrow_forward</span>
+        </a>
+      </div>
+
+      <div class="bg-white p-8 rounded-xl shadow-[0px_4px_20px_rgba(0,0,0,0.05)] hover:shadow-[0px_8px_30px_rgba(0,0,0,0.08)] transition-all group">
+        <div class="w-16 h-16 bg-primary-container/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary-container/20 transition-colors">
+          <span class="material-symbols-outlined text-primary text-3xl">sanitizer</span>
+        </div>
+        <h3 class="font-headline-md text-headline-md mb-3">Sanitization</h3>
+        <p class="font-body-md text-body-md text-on-surface-variant mb-6">Hospital-grade disinfection and sanitization services for homes, offices, and commercial spaces.</p>
+        <a class="flex items-center text-primary font-bold gap-2 group-hover:gap-3 transition-all" href="#">
+          <span class="font-label-md text-label-md">Learn More</span>
+          <span class="material-symbols-outlined text-sm">arrow_forward</span>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Emergency Banner -->
+<section class="bg-inverse-surface py-stack-md">
+  <div class="max-w-container-max mx-auto px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-gutter text-white">
+    <div class="flex items-center gap-gutter">
+      <div class="animate-pulse bg-error w-4 h-4 rounded-full"></div>
+      <div>
+        <h4 class="font-headline-md text-headline-md">Emergency Pest Crisis?</h4>
+        <p class="font-body-md text-body-md opacity-80">Our experts are on standby 24/7 for immediate response.</p>
+      </div>
+    </div>
+    <a class="flex items-center gap-4 bg-primary px-8 py-4 rounded-lg font-button-text text-button-text hover:opacity-90" href="tel:9999999999">
+      <span class="material-symbols-outlined">phone_enabled</span>
+      Call Now
+    </a>
+  </div>
+</section>
+
+<!-- Process Section -->
+<section class="py-section-gap bg-surface-container-lowest">
+  <div class="max-w-container-max mx-auto px-margin-desktop">
+    <div class="text-center mb-stack-md">
+      <h2 class="font-headline-lg text-headline-lg text-primary">Our 3-Step Cleanse</h2>
+      <p class="font-body-md text-body-md text-on-surface-variant max-w-xl mx-auto">A systematic approach to ensuring your environment stays safe and pest-free.</p>
+    </div>
+    <div class="relative grid grid-cols-1 md:grid-cols-3 gap-gutter mt-stack-md">
+      <div class="hidden md:block absolute top-1/2 left-0 w-full h-1 bg-primary-container/10 -translate-y-1/2 z-0"></div>
+
+      <div class="relative z-10 text-center flex flex-col items-center">
+        <div class="w-20 h-20 bg-primary text-white rounded-full flex items-center justify-center font-headline-md mb-6 shadow-xl">
+          <span class="material-symbols-outlined text-4xl">search</span>
+        </div>
+        <h3 class="font-headline-md text-headline-md mb-2">1. Detailed Inspection</h3>
+        <p class="font-body-md text-body-md text-on-surface-variant">We identify entry points, nesting areas, and potential risks specific to your property.</p>
+      </div>
+
+      <div class="relative z-10 text-center flex flex-col items-center">
+        <div class="w-20 h-20 bg-primary text-white rounded-full flex items-center justify-center font-headline-md mb-6 shadow-xl">
+          <span class="material-symbols-outlined text-4xl">medical_services</span>
+        </div>
+        <h3 class="font-headline-md text-headline-md mb-2">2. Precision Treatment</h3>
+        <p class="font-body-md text-body-md text-on-surface-variant">Targeted elimination using eco-friendly materials that are safe for pets and children.</p>
+      </div>
+
+      <div class="relative z-10 text-center flex flex-col items-center">
+        <div class="w-20 h-20 bg-primary text-white rounded-full flex items-center justify-center font-headline-md mb-6 shadow-xl">
+          <span class="material-symbols-outlined text-4xl">shield</span>
+        </div>
+        <h3 class="font-headline-md text-headline-md mb-2">3. Ongoing Prevention</h3>
+        <p class="font-body-md text-body-md text-on-surface-variant">Seasonal monitoring and barrier reinforcement to prevent future infestations.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Reviews Section -->
+<section class="py-section-gap bg-surface overflow-hidden">
+  <div class="max-w-container-max mx-auto px-margin-desktop">
+    <div class="text-center mb-stack-md">
+      <h2 class="font-headline-lg text-headline-lg text-primary mb-4">What Our Customers Say</h2>
+      <p class="font-body-md text-body-md text-on-surface-variant max-w-xl mx-auto">Real reviews from real people we've helped protect.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter mt-stack-md">
+
+      <div class="bg-white p-8 rounded-xl shadow-sm border-l-4 border-primary">
+        <div class="flex gap-1 text-[#f59e0b] mb-4">
+          <span class="material-symbols-outlined">star</span>
+          <span class="material-symbols-outlined">star</span>
+          <span class="material-symbols-outlined">star</span>
+          <span class="material-symbols-outlined">star</span>
+          <span class="material-symbols-outlined">star</span>
+        </div>
+        <p class="font-body-lg text-body-lg italic mb-6">"Professional, punctual, and highly effective. We had a persistent ant problem that three other companies couldn't solve. SafeGuard fixed it in one visit."</p>
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 bg-surface-variant rounded-full overflow-hidden shrink-0">
+            <img alt="Sarah Miller" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgP8DOPTDzokba67MQg0WH4svwMNesRJNF1BO_f0g1RFuH9clP9RVoxvrLN6SU01ualWuQNYoIixktCu1rGGqj96EBRLIqnHOxMjTbfRjpPd07iqxcQ2uMN947ROzMGQFmy3N9RyTgu3GrFdqhZadgvgZbF0C-DzS28IOxlcSsCurpANJ0QxOux72WSKfBJ02uoD_Hjy3-TxtlMs3yabjK9zge971kZ8evvORViGS-OC4IisN2QG5ECqIqkC7tZCGnyYO9M_VhxxU" />
+          </div>
+          <div>
+            <p class="font-label-md text-label-md text-primary">Sarah Miller</p>
+            <p class="text-xs text-on-surface-variant">Homeowner in Seattle</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white p-8 rounded-xl shadow-sm border-l-4 border-primary">
+        <div class="flex gap-1 text-[#f59e0b] mb-4">
+          <span class="material-symbols-outlined">star</span>
+          <span class="material-symbols-outlined">star</span>
+          <span class="material-symbols-outlined">star</span>
+          <span class="material-symbols-outlined">star</span>
+          <span class="material-symbols-outlined">star</span>
+        </div>
+        <p class="font-body-lg text-body-lg italic mb-6">"I was terrified of the roach infestation in my kitchen. They were so respectful and thorough. Haven't seen a single roach since."</p>
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 bg-primary-container/20 rounded-full flex items-center justify-center text-primary font-bold shrink-0">JM</div>
+          <div>
+            <p class="font-label-md text-label-md text-primary">James Mitchell</p>
+            <p class="text-xs text-on-surface-variant">Rental Property Owner</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white p-8 rounded-xl shadow-sm border-l-4 border-primary">
+        <div class="flex gap-1 text-[#f59e0b] mb-4">
+          <span class="material-symbols-outlined">star</span>
+          <span class="material-symbols-outlined">star</span>
+          <span class="material-symbols-outlined">star</span>
+          <span class="material-symbols-outlined">star</span>
+          <span class="material-symbols-outlined">star</span>
+        </div>
+        <p class="font-body-lg text-body-lg italic mb-6">"We use SafeGuard for our restaurant. They're always on time, discreet, and our health inspection scores have never been better."</p>
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 bg-surface-variant rounded-full overflow-hidden shrink-0">
+            <img alt="Lisa Chen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgP8DOPTDzokba67MQg0WH4svwMNesRJNF1BO_f0g1RFuH9clP9RVoxvrLN6SU01ualWuQNYoIixktCu1rGGqj96EBRLIqnHOxMjTbfRjpPd07iqxcQ2uMN947ROzMGQFmy3N9RyTgu3GrFdqhZadgvgZbF0C-DzS28IOxlcSsCurpANJ0QxOux72WSKfBJ02uoD_Hjy3-TxtlMs3yabjK9zge971kZ8evvORViGS-OC4IisN2QG5ECqIqkC7tZCGnyYO9M_VhxxU" />
+          </div>
+          <div>
+            <p class="font-label-md text-label-md text-primary">Lisa Chen</p>
+            <p class="text-xs text-on-surface-variant">Restaurant Owner</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="py-section-gap bg-surface-container-low">
+  <div class="max-w-container-max mx-auto px-margin-desktop">
+    <div class="text-center mb-stack-md">
+      <h2 class="font-headline-lg text-headline-lg text-primary mb-4">Frequently Asked Questions</h2>
+      <p class="font-body-md text-body-md text-on-surface-variant max-w-xl mx-auto">Quick answers to the most common questions we hear.</p>
+    </div>
+    <div class="max-w-container-max mx-auto space-y-4">
+      <details class="group bg-surface-container-lowest rounded-lg transition-all shadow-sm" open="">
+        <summary class="list-none flex justify-between items-center p-6 cursor-pointer">
+          <span class="font-headline-md text-headline-md text-on-surface">Are your treatments safe for pets?</span>
+          <span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+        </summary>
+        <div class="px-6 pb-6 text-on-surface-variant font-body-md">
+          Absolutely. We use hospital-grade, EPA-approved solutions specifically chosen for their low toxicity to mammals while remaining lethal to pests. We provide specific safety protocols for every visit.
+        </div>
+      </details>
+      <details class="group bg-surface-container-lowest rounded-lg transition-all shadow-sm">
+        <summary class="list-none flex justify-between items-center p-6 cursor-pointer">
+          <span class="font-headline-md text-headline-md text-on-surface">How long does a typical service take?</span>
+          <span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+        </summary>
+        <div class="px-6 pb-6 text-on-surface-variant font-body-md">
+          Most residential inspections and initial treatments take between 45 to 90 minutes depending on property size and infestation level.
+        </div>
+      </details>
+      <details class="group bg-surface-container-lowest rounded-lg transition-all shadow-sm">
+        <summary class="list-none flex justify-between items-center p-6 cursor-pointer">
+          <span class="font-headline-md text-headline-md text-on-surface">Do you offer a service guarantee?</span>
+          <span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+        </summary>
+        <div class="px-6 pb-6 text-on-surface-variant font-body-md">
+          Yes. If pests return between scheduled visits, we return for free to re-treat the area. Your satisfaction is our primary metric.
+        </div>
+      </details>
+      <details class="group bg-surface-container-lowest rounded-lg transition-all shadow-sm">
+        <summary class="list-none flex justify-between items-center p-6 cursor-pointer">
+          <span class="font-headline-md text-headline-md text-on-surface">How soon can you respond to an emergency?</span>
+          <span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+        </summary>
+        <div class="px-6 pb-6 text-on-surface-variant font-body-md">
+          We offer 24/7 emergency response. For urgent infestations, we can typically have a technician at your door within 2–4 hours.
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- Detailed Contact Form -->
+<section class="py-section-gap bg-surface-container-highest">
+  <div class="max-w-container-max mx-auto px-margin-desktop">
+    <div class="bg-white rounded-2xl shadow-xl overflow-hidden flex flex-col lg:flex-row">
+
+      <div class="lg:w-1/3 bg-primary p-12 text-on-primary">
+        <h2 class="font-headline-lg text-headline-lg mb-stack-md">Request Your Free Inspection</h2>
+        <p class="font-body-md text-body-md opacity-80 mb-stack-md">Provide your details and one of our licensed technicians will reach out within 2 hours to schedule your zero-cost evaluation.</p>
+        <div class="space-y-6 mt-12">
+          <div class="flex items-center gap-4">
+            <span class="material-symbols-outlined">location_on</span>
+            <span class="font-label-md">SAS Nagar Mohali, Punjab</span>
+          </div>
+          <div class="flex items-center gap-4">
+            <span class="material-symbols-outlined">mail</span>
+            <span class="font-label-md">service@deeppestcontrol.com</span>
+          </div>
+          <div class="flex items-center gap-4">
+            <span class="material-symbols-outlined">schedule</span>
+            <span class="font-label-md">Mon - Sat: 8am - 7pm (24/7 Emergency)</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:w-2/3 p-12">
+        <form class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+          <div class="flex flex-col gap-2">
+            <label class="font-label-md text-label-md text-on-surface-variant">Full Name</label>
+            <input class="p-4 border border-outline-variant/50 rounded-lg focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="John Doe" type="text" />
+          </div>
+          <div class="flex flex-col gap-2">
+            <label class="font-label-md text-label-md text-on-surface-variant">Phone Number</label>
+            <input class="p-4 border border-outline-variant/50 rounded-lg focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="9999999999" type="tel" />
+          </div>
+          <div class="flex flex-col gap-2">
+            <label class="font-label-md text-label-md text-on-surface-variant">Email Address</label>
+            <input class="p-4 border border-outline-variant/50 rounded-lg focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="john@example.com" type="email" />
+          </div>
+          <div class="flex flex-col gap-2">
+            <label class="font-label-md text-label-md text-on-surface-variant">Pest Issue</label>
+            <select class="p-4 border border-outline-variant/50 rounded-lg focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all">
+              <option>Select a category</option>
+              <option>Termites</option>
+              <option>Rodents</option>
+              <option>Ants/Roaches</option>
+              <option>Bed Bugs</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="flex flex-col gap-2 md:col-span-2">
+            <label class="font-label-md text-label-md text-on-surface-variant">Message</label>
+            <textarea class="p-4 border border-outline-variant/50 rounded-lg focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="Describe your situation..." rows="4"></textarea>
+          </div>
+          <div class="md:col-span-2">
+            <button class="w-full md:w-auto bg-primary text-on-primary px-12 py-4 rounded-lg font-button-text text-button-text hover:bg-primary-container transition-all shadow-lg" type="submit">Submit Request</button>
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-inverse-surface border-t border-outline-variant/30">
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-stack-md w-full max-w-container-max mx-auto">
+    <div class="col-span-1">
+      <span class="text-headline-md font-headline-md font-bold text-primary dark:text-primary-fixed-dim">Deep Pest Control</span>
+      <!-- <p class="mt-4 font-body-md text-body-md text-on-surface-variant dark:text-surface-variant">Providing professional pest protection since 1998. Your safety is our mission.</p> -->
+    </div>
+    <div>
+      <h4 class="font-label-md text-label-md text-primary font-bold mb-4">Pest Services</h4>
+      <ul class="space-y-2">
+        <li><a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors" href="#">Termite Control</a></li>
+        <li><a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors" href="#">Rodent Removal</a></li>
+        <li><a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors" href="#">Bed Bug Treatment</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="font-label-md text-label-md text-primary font-bold mb-4">Quick Links</h4>
+      <ul class="space-y-2">
+        <li><a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors" href="#">Home</a></li>
+        <li><a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors" href="#">About</a></li>
+        <li><a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors" href="#">Service</a></li>
+        <li><a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors" href="#">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="font-label-md text-label-md text-primary font-bold mb-4">Connect</h4>
+      <div class="flex gap-4">
+        <a class="text-on-surface-variant hover:text-primary" href="#"><span class="material-symbols-outlined">public</span></a>
+        <a class="text-on-surface-variant hover:text-primary" href="#"><span class="material-symbols-outlined">share</span></a>
+        <a class="text-on-surface-variant hover:text-primary" href="#"><span class="material-symbols-outlined">thumb_up</span></a>
+      </div>
+    </div>
+  </div>
+  <div class="max-w-container-max mx-auto px-margin-desktop py-8 border-t border-outline-variant/10 text-center text-xs text-on-surface-variant/60">
+    &copy; 2024 SafeGuard Pest Control. EPA Licensed &amp; Insured. All Rights Reserved.
+  </div>
+</footer>
+
+  <script src="assets/js/modal.js"></script>
+
+  <div class="modal-overlay" id="inspection-modal">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content bg-white rounded-2xl shadow-xl p-8 sm:p-12">
+      <button class="modal-close" type="button" aria-label="Close">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+      <h2 class="font-headline-lg text-headline-lg text-primary mb-2">Request Free Inspection</h2>
+      <p class="font-body-md text-body-md text-on-surface-variant mb-6">Fill in your details and we'll get back to you within 2 hours.</p>
+      <form class="grid grid-cols-1 sm:grid-cols-2 gap-gutter">
+        <div class="flex flex-col gap-2 sm:col-span-2">
+          <label class="font-label-md text-label-md text-on-surface-variant">Full Name</label>
+          <input class="p-4 border border-outline-variant/50 rounded-lg focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="John Doe" type="text" />
+        </div>
+        <div class="flex flex-col gap-2">
+          <label class="font-label-md text-label-md text-on-surface-variant">Phone Number</label>
+          <input class="p-4 border border-outline-variant/50 rounded-lg focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="9999999999" type="tel" />
+        </div>
+        <div class="flex flex-col gap-2">
+          <label class="font-label-md text-label-md text-on-surface-variant">Email Address</label>
+          <input class="p-4 border border-outline-variant/50 rounded-lg focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="john@example.com" type="email" />
+        </div>
+        <div class="flex flex-col gap-2">
+          <label class="font-label-md text-label-md text-on-surface-variant">Pest Issue</label>
+          <select class="p-4 border border-outline-variant/50 rounded-lg focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all">
+            <option>Select a category</option>
+            <option>Termites</option>
+            <option>Rodents</option>
+            <option>Ants/Roaches</option>
+            <option>Bed Bugs</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="flex flex-col gap-2">
+          <label class="font-label-md text-label-md text-on-surface-variant">Preferred Date</label>
+          <input class="p-4 border border-outline-variant/50 rounded-lg focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" type="date" />
+        </div>
+        <div class="flex flex-col gap-2 sm:col-span-2">
+          <label class="font-label-md text-label-md text-on-surface-variant">Message</label>
+          <textarea class="p-4 border border-outline-variant/50 rounded-lg focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="Describe your situation..." rows="3"></textarea>
+        </div>
+        <div class="sm:col-span-2">
+          <button class="w-full bg-primary text-on-primary px-12 py-4 rounded-lg font-button-text text-button-text hover:bg-primary-container transition-all shadow-lg" type="submit">Submit Request</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>
